@@ -1,14 +1,14 @@
 ## 🍔 Kitchen Chaos
 
-A **fast-paced 3D low-poly restaurant management game** built around speed, multitasking, and hitting your daily target:
+A **fast-paced 3D low-poly restaurant management game** inspired by the game jam theme **"Everything is Temporary"**:
 
-> **Cook fast, keep customers happy, and hit your revenue goal before the shift ends.**
+> **Cook fast, repair failing stations on the fly, and hit your revenue goal before your shift—and your equipment—give out.**
 
 In **Kitchen Chaos**, you step behind the counter during the busiest rush hour in town as hungry guests line up with specific burger orders.
 
-Every second counts — **unprepped ingredients, burned patties, and impatient customers will cost you the shift**.
+Nothing in this kitchen is built to last — **customer patience is fleeting, stoves break down, and stations fail right in the middle of a rush**.
 
-The only way to survive the day… is to **master the kitchen workflow**.
+The only way to survive the shift… is to **master the workflow and fix things before the kitchen collapses**.
 
 ---
 
@@ -37,25 +37,28 @@ Step inside the kitchen through these in-game screenshots.
 
 ## 🎮 Gameplay Overview
 
-Kitchen Chaos revolves around **high-speed order management, customer satisfaction, and time-critical execution**.
+Kitchen Chaos revolves around **high-speed order management, on-the-fly equipment repairs, and time-critical execution**.
 
 At the start of each shift, you are given a **daily revenue goal** and a **countdown timer** marking the end of the day. Once customers begin arriving, you must juggle chopping, grilling, plating, and serving without letting orders pile up.
 
-Delivering accurate meals quickly boosts satisfaction and maximizes revenue, while slow service or ruined food pushes the kitchen closer to chaos.
+True to the theme **"Everything is Temporary,"** your kitchen equipment wears down under pressure — **stoves break down and stations fail mid-rush**, forcing you to repair faulty counters on the fly before your entire production line grinds to a halt.
 
-Every shift challenges you to optimize your route, manage counter space, and clear the daily target before time runs out.
+Delivering accurate meals quickly boosts satisfaction and maximizes revenue, while slow service, ruined food, or broken stations push the kitchen closer to chaos.
+
+Every shift challenges you to optimize your route, manage counter space and emergency repairs, and clear the daily target before time runs out.
 
 ---
 
-## ⏱️ The Shift & Revenue Mechanic
+## ⏳ "Everything is Temporary" & Shift Mechanics
 
-Balancing **order speed, customer patience, and daily revenue** is the core challenge of every shift.
+Balancing **order speed, failing equipment, and daily revenue** is the core challenge of every shift.
 
-### 🔹 Managing the Rush
+### 🔹 Managing the Rush & Failing Stations
 
-- Customers arrive with specific burger recipes and individual patience timers.
+- Customers arrive with specific burger recipes and temporary patience timers that tick down fast.
 - Ingredients must be **chopped, cooked, and plated** in the proper sequence across specialized stations.
 - Leaving patties on the stove too long burns them, forcing you to use the **Trash Can** and restart.
+- Working stations are only temporary — **stoves and counters can break down mid-shift**, halting prep until you step in and repair them on the fly.
 
 ### 🔸 Beat the Clock & Hit the Goal
 
@@ -63,7 +66,7 @@ Balancing **order speed, customer patience, and daily revenue** is the core chal
 - You must reach the required revenue before the **day timer** hits zero.
 - Smart use of **Clear Counters** for temporary storage keeps your hands free and your workflow fast.
 
-This creates a constant tension between **rushing out orders and maintaining kitchen precision**.
+This creates a constant tension between **rushing out orders, repairing failing stations, and maintaining kitchen precision**.
 
 ---
 
@@ -81,6 +84,7 @@ The dining room and kitchen work together to test your adaptability:
 ## ✨ Features
 
 - Chunky **low-poly 3D art style** built with **100% original, team-created assets** (zero AI-generated content).
+- **Failing station & repair mechanics** inspired by the *"Everything is Temporary"* theme, where stoves and counters break down mid-rush.
 - **Shift-based progression loop** featuring daily revenue targets and countdown timers.
 - **10 modular kitchen stations** supporting multi-stage food preparation and assembly.
 - **Three distinct customer archetypes** (Normal, Critic, Mystery) with dynamic patience and payouts.
@@ -93,19 +97,20 @@ The dining room and kitchen work together to test your adaptability:
 
 - Unity 6
 - C#
-- Modular Counter Inheritance Architecture (`BaseCounter`)
+- Modular Counter Interaction Architecture
+- Station Durability & On-the-Fly Repair Systems
 - Customer AI & Queue Management Systems
-- 3D Physics Raycasting & Singleton Audio System (`SoundManager`)
+- 3D Physics Raycasting & Dynamic Audio System
 
 ---
 
 ## 📌 Development Concept
 
-Built by a **team of two for the GDAI Game Jam**, Kitchen Chaos explores a classic arcade design philosophy:
+Built by a **team of two for the GDAI Game Jam** under the theme **"Everything is Temporary"**, Kitchen Chaos explores a classic arcade design philosophy:
 
-> **Simple kitchen tasks become intense when time, space, and customer patience run out.**
+> **When working equipment, customer patience, and shift time are all temporary, every second becomes a crisis-management decision.**
 
-By pairing handcrafted low-poly visuals with modular counter interactions and escalating rush-hour pressure, every shift becomes a test of coordination and prioritization.
+By pairing handcrafted low-poly visuals with modular counter interactions, mid-rush breakdowns, and escalating crowd pressure, every shift becomes a test of coordination, repair prioritization, and speed.
 
 The result is an accessible arcade cooking game focused on **tight gameplay loops, clear visual feedback, and frantic fun**.
 
