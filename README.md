@@ -14,8 +14,11 @@ The only way to survive the shift… is to **master the workflow and fix things 
 
 ## 🎮 Play the Game
 
-[**▶ Download & Play Kitchen Chaos (Latest Release)**](https://github.com/343ANIKET/kitchen-chaos/releases/latest)  
 [**▶ Play Kitchen Chaos on itch.io**](https://apexinteractive.itch.io/kitchen-chaos)
+
+## Download
+[![Download Facade v1.0](https://img.shields.io/badge/Download-Facade%20v1.0%20(Windows)-brightgreen?style=for-the-badge)](https://github.com/343ANIKET/FACADE-ShowCase/releases/latest/download/Facade_Version1.0.zip)
+
 
 ---
 
