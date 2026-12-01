@@ -27,13 +27,13 @@ The only way to survive the shift… is to **master the workflow and fix things 
 Step inside the kitchen through these in-game screenshots.
 
 <p align="center">
-  <img src="https://github.com/343ANIKET/kitchen-chaos/raw/main/screenshots/KC1.png" width="49%" />
-  <img src="https://github.com/343ANIKET/kitchen-chaos/raw/main/screenshots/KC2.png" width="49%" />
+  <img src="https://github.com/343ANIKET/Kitchen-Chaos-Showcase/raw/main/screenshots/KC1.png" width="49%" />
+  <img src="https://github.com/343ANIKET/Kitchen-Chaos-Showcase/raw/main/screenshots/KC2.png" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/343ANIKET/kitchen-chaos/raw/main/screenshots/KC3.png" width="49%" />
-  <img src="https://github.com/343ANIKET/kitchen-chaos/raw/main/screenshots/KC4.png" width="49%" />
+  <img src="https://github.com/343ANIKET/Kitchen-Chaos-Showcase/raw/main/screenshots/KC3.png" width="49%" />
+  <img src="https://github.com/343ANIKET/Kitchen-Chaos-Showcase/raw/main/screenshots/KC4.png" width="49%" />
 </p>
 
 ---
